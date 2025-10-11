@@ -11,7 +11,7 @@ jobs:
     runs-on: ubuntu-latest
     steps: 
       - name: Checkout Code
-        uses: actions/checkout@5.0.0
+        uses: actions/checkout@v5.0.0
 
       - name: Set up python enviornment
         uses: actions/setup-python@v6.0.0
